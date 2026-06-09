@@ -1,0 +1,13 @@
+const navToggle = document.querySelector(".nav-toggle");
+const siteNav = document.querySelector(".site-nav");
+
+if (navToggle && siteNav) {
+  navToggle.addEventListener("click", () => {
+    const isOpen = siteNav.classList.toggle("is-open");
+    navToggle.setAttribute("aria-expanded", String(isOpen));
+  });
+}
+
+document.querySelectorAll(".contact-redirect").forEach((link) => {
+  link.setAttribute("href", "https://www.biztechra.site/");
+});
