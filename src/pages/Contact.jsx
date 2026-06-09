@@ -1,7 +1,36 @@
 import { useState } from 'react';
 import { Helmet } from 'react-helmet';
 import { motion } from 'framer-motion';
-import { MapPin, Phone, Mail, Facebook, Instagram, Linkedin } from 'lucide-react';
+import { MapPin, Phone, Mail } from 'lucide-react';
+
+// Inline SVG replacements for brand icons not available in all lucide-react versions
+const FacebookIcon = ({ className }) => (
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+    fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"
+    className={className}>
+    <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+  </svg>
+);
+
+const InstagramIcon = ({ className }) => (
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+    fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"
+    className={className}>
+    <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+    <circle cx="12" cy="12" r="4" />
+    <circle cx="17.5" cy="6.5" r="0.5" fill="currentColor" stroke="none" />
+  </svg>
+);
+
+const LinkedinIcon = ({ className }) => (
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+    fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"
+    className={className}>
+    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+    <rect x="2" y="9" width="4" height="12" />
+    <circle cx="4" cy="4" r="2" />
+  </svg>
+);
 
 export default function Contact() {
   const [newsletter, setNewsletter] = useState('');
@@ -51,9 +80,9 @@ export default function Contact() {
   ];
 
   const socials = [
-    { icon: <Facebook className="w-6 h-6" />, href: 'https://facebook.com', label: 'Facebook' },
-    { icon: <Instagram className="w-6 h-6" />, href: 'https://instagram.com', label: 'Instagram' },
-    { icon: <Linkedin className="w-6 h-6" />, href: 'https://linkedin.com', label: 'LinkedIn' },
+    { icon: <FacebookIcon className="w-6 h-6" />, href: 'https://facebook.com', label: 'Facebook' },
+    { icon: <InstagramIcon className="w-6 h-6" />, href: 'https://instagram.com', label: 'Instagram' },
+    { icon: <LinkedinIcon className="w-6 h-6" />, href: 'https://linkedin.com', label: 'LinkedIn' },
   ];
 
   return (
