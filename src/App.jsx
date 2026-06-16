@@ -21,6 +21,15 @@ function App() {
             <Route path="/contact" element={<Contact />} />
           </Routes>
         </main>
+        <div className="w-full text-center py-[10px] text-[13px] bg-[#F1F5F9] text-[#6B7280]">
+          Designed & Developed by{' '}
+          <a
+            href="mailto:biztechresourceanalyst@gmail.com"
+            className="font-semibold underline cursor-pointer transition-colors text-[#00B4D8] hover:text-[#33c9ea]"
+          >
+            BizTech Resource Analyst
+          </a>
+        </div>
         <Footer />
       </div>
     </Router>
